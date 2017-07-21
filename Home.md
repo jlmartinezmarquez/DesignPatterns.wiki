@@ -1,4 +1,4 @@
-Welcome to the DesignPatterns wiki!
+Welcome to the _DesignPatterns_ wiki!
 
 Identify when to use a Design pattern:
 
@@ -8,4 +8,4 @@ Identify when to use a Design pattern:
 
 * **Adapter pattern**: When needing to wrap an existing class into an interface, e.g., to be injected to another class to meet DI, assuming that such class doesn't implement any interface.
 
-* **Brid
+* **Bridge pattern**: 
