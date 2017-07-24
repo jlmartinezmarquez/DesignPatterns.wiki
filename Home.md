@@ -16,3 +16,5 @@ Identify when to use a Design pattern:
 [More info about Brige Pattern here](https://dotnetcodr.com/2013/07/29/design-patterns-and-practices-in-net-the-bridge-pattern/)
 
 * **Chain of Responsability Pattern**: When having a collection of items and every item decides what to do with itself, rather than being a thing decided when looking at the collection from above
+
+* **Composite Pattern**: When having things that can be groupped and move logic inside that group (composite) class
