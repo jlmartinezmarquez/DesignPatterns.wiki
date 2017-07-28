@@ -15,7 +15,7 @@ Identify when to use a Design pattern:
 * **Bridge pattern**: When the implementation of a common method in several classes that implement the same interface needs to be changed not depending on the nature of those classes, but on something else (that will be put on the IBridge-Bridge class).
 [More info about Brige Pattern here](https://dotnetcodr.com/2013/07/29/design-patterns-and-practices-in-net-the-bridge-pattern/)
 
-* **Chain of Responsability Pattern**: When having a collection of items and every item decides what to do with itself, rather than being a thing decided when looking at the collection from above
+* **Chain of Responsability Pattern**: When having a collection of a certain number of items and every item decides what to do with itself, rather than being a thing decided when looking at the collection from above. This pattern basically saves you a loop, the kind of: break the look if I got what I was looking for
 
 * **Composite Pattern**: When having things that can be groupped and move logic inside that group (composite) class
 
