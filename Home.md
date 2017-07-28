@@ -24,3 +24,5 @@ Identify when to use a Design pattern:
 * **Facade pattern**: When having a complex system with loads of methods, many of then you don't need to use. Or when wanting to hide legacy poorly written code that you want to hide behind an interface.
 
 * **Iterator pattern**: When needing to iterate through a collection of items not wanting to expose some of its methos and properties
+
+* **Mediator pattern**: When needing to communicate two or more objects
