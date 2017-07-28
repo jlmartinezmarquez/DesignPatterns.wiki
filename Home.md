@@ -26,3 +26,5 @@ Identify when to use a Design pattern:
 * **Iterator pattern**: When needing to iterate through a collection of items not wanting to expose some of its methos and properties
 
 * **Mediator pattern**: When needing to communicate two or more objects
+
+* **Observer pattern**: Notify the change of state to a number of objects when the state of certain objects change
