@@ -18,3 +18,5 @@ Identify when to use a Design pattern:
 * **Chain of Responsability Pattern**: When having a collection of items and every item decides what to do with itself, rather than being a thing decided when looking at the collection from above
 
 * **Composite Pattern**: When having things that can be groupped and move logic inside that group (composite) class
+
+* **Decorator pattern**: When needing to extend functionality for a class
