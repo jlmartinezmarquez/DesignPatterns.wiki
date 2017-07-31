@@ -5,7 +5,6 @@ Identify when to use a Design pattern:
 * **Singleton pattern**: When you need a unique instance of an object, taking in consideration of not breaking Single Responsability and that by default it's not thread safe (and we are developing Web Sites here).
 [More info about how to implement Singleton in .NET for web sites](https://dotnetcodr.com/2013/05/09/design-patterns-and-practices-in-net-the-singleton-pattern/)
 
-
 * **Factory pattern**: When you have to instance several objects not knowing in advance what's the concrete class they belong to, you only know the interface they implement (or the abstract class their classes inherit from).
 
 * **Strategy pattern**: Pretty much the same than before, but invoking a method rather than a constructor
@@ -30,3 +29,5 @@ Identify when to use a Design pattern:
 * **Observer pattern**: Notify the change of state to a number of objects when the state of certain objects change
 
 * **State pattern**: When the same object has a different behaviour depending on its state. To avoid switch conditionals checking the state of the object and acting according to it.
+
+* **Template method pattern**: When needing to define a strict algorithm on an abstract class, so all the classes inheriting from that one just implement the different steps of the Template method, but not the method itself as it has the same steps and on the same order in every subclass.
