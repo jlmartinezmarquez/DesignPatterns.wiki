@@ -17,14 +17,16 @@ Identify when to use a Design pattern:
 
 * **Chain of Responsability Pattern**: When having a collection of a certain number of items and every item decides what to do with itself, rather than being a thing decided when looking at the collection from above. This pattern basically saves you a loop, the kind of: break the look if I got what I was looking for
 
-* **Composite Pattern**: When having things that can be groupped and move logic inside that group (composite) class
+* **Composite Pattern**: When having things that can be grouped and move logic inside that group (composite) class
 
 * **Decorator pattern**: When needing to extend functionality for a class
 
 * **Facade pattern**: When having a complex system with loads of methods, many of then you don't need to use. Or when wanting to hide legacy poorly written code that you want to hide behind an interface.
 
-* **Iterator pattern**: When needing to iterate through a collection of items not wanting to expose some of its methos and properties
+* **Iterator pattern**: When needing to iterate through a collection of items not wanting to expose some of its methods and properties
 
 * **Mediator pattern**: When needing to communicate two or more objects
 
 * **Observer pattern**: Notify the change of state to a number of objects when the state of certain objects change
+
+* **State pattern**: When the same object has a different behaviour depending on its state. To avoid switch conditionals checking the state of the object and acting according to it.
