@@ -28,6 +28,6 @@ Identify when to use a Design pattern:
 
 * **Observer pattern**: Notify the change of state to a number of objects when the state of certain objects change
 
-* **State pattern**: When the same object has a different behaviour depending on its state. To avoid switch conditionals checking the state of the object and acting according to it.
+* **State pattern**: When the same object has a different behaviour depending on its state. To avoid switch conditionals checking the state of the object and acting according to it. Useful for when the object can change from some states to certain ones, but not to the rest of them.
 
 * **Template method pattern**: When needing to define a strict algorithm on an abstract class, so all the classes inheriting from that one just implement the different steps of the Template method, but not the method itself as it has the same steps and on the same order in every subclass.
